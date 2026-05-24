@@ -1,4 +1,4 @@
-# vibemon
+# MovieMateAI
 
 A new Flutter project.
 
