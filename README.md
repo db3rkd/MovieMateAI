@@ -2,6 +2,13 @@
 
 MovieMate AI is your intelligent companion for discovering movies and TV shows. Stop endlessly scrolling through categories—just describe the "vibe" or mood you're looking for, and let Artificial Intelligence find the perfect match!
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6d2f1d85-bee1-4bbb-afe5-fd1f919cfed6" width="22%" />
+  <img src="https://github.com/user-attachments/assets/bd0f6a24-7b41-4654-823c-ef386846ce78" width="22%" />
+  <img src="https://github.com/user-attachments/assets/d5f4bf4a-889c-400b-896c-4f509dbe1b35" width="22%" />
+  <img src="https://github.com/user-attachments/assets/d757301a-a9db-4fc8-adaa-ac42feed4d3d" width="22%" />
+</p>
+
 ## ✨ Features
 
 *   **🤖 AI-Powered Vibe Search:** Describe your mood (e.g., "A cyberpunk story with a sad ending" or "80s horror set in space"), and our Hugging Face vector AI will find the exact movies/shows that match.
@@ -26,6 +33,3 @@ You can download the latest Android APK directly from the Releases page:
 *   **AI Model:** BAAI/bge-small-en-v1.5 via [Hugging Face](https://huggingface.co/)
 *   **Data Source:** [TMDB API](https://www.themoviedb.org/)
 
-## 🔒 Security Note
-
-All sensitive keys (like Supabase API keys and Hugging Face tokens) are securely handled. Backend AI requests are routed through **Supabase Edge Functions**, keeping the frontend fully secure. 
